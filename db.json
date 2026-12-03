@@ -1,0 +1,62 @@
+{
+  "customers": [
+    {
+      "name": "sam",
+      "phone": "9999999999",
+      "email": "sam@gmail.com",
+      "address": "samvilla london",
+      "id": 1
+    },
+    {
+      "name": "sam",
+      "phone": "9999999999",
+      "email": "sam@gmail.com",
+      "address": "samvilla london",
+      "id": 2
+    },
+    {
+      "name": "sam",
+      "phone": "9999999999",
+      "email": "sam@gmail.com",
+      "address": "samvilla london",
+      "id": 3
+    },
+    {
+      "name": "sam",
+      "phone": "9999999999",
+      "email": "sam@gmail.com",
+      "address": "samvilla london",
+      "id": 4
+    },
+    {
+      "name": "john",
+      "phone": "1234567890",
+      "email": "john@gmail.com",
+      "address": "johnvilla",
+      "id": 5
+    },
+    {
+      "name": "peter",
+      "phone": "0000000000",
+      "email": "peter@yahoo.com",
+      "address": "petervilla",
+      "id": 6
+    },
+    {
+      "name": "emily",
+      "phone": "8282826464",
+      "email": "emily@gmail.com",
+      "address": "emily apartment",
+      "id": 7
+    },
+    {
+      "name": "sara",
+      "phone": "7575757575",
+      "email": "sara@yahoo.com",
+      "address": "sarabhavan",
+      "id": 8
+    }
+  ],
+  "technicians": [],
+  "repairs": []
+}
