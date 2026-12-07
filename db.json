@@ -1,48 +1,6 @@
 {
   "customers": [
     {
-      "name": "sam",
-      "phone": "9999999999",
-      "email": "sam@gmail.com",
-      "address": "samvilla london",
-      "id": 1
-    },
-    {
-      "name": "sam",
-      "phone": "9999999999",
-      "email": "sam@gmail.com",
-      "address": "samvilla london",
-      "id": 2
-    },
-    {
-      "name": "sam",
-      "phone": "9999999999",
-      "email": "sam@gmail.com",
-      "address": "samvilla london",
-      "id": 3
-    },
-    {
-      "name": "sam",
-      "phone": "9999999999",
-      "email": "sam@gmail.com",
-      "address": "samvilla london",
-      "id": 4
-    },
-    {
-      "name": "john",
-      "phone": "1234567890",
-      "email": "john@gmail.com",
-      "address": "johnvilla",
-      "id": 5
-    },
-    {
-      "name": "peter",
-      "phone": "0000000000",
-      "email": "peter@yahoo.com",
-      "address": "petervilla",
-      "id": 6
-    },
-    {
       "name": "emily",
       "phone": "8282826464",
       "email": "emily@gmail.com",
@@ -50,13 +8,89 @@
       "id": 7
     },
     {
-      "name": "sara",
-      "phone": "7575757575",
-      "email": "sara@yahoo.com",
-      "address": "sarabhavan",
+      "name": "sara jacob",
+      "phone": "7575757579",
+      "email": "sara@gmail.com",
+      "address": "sara villa",
       "id": 8
+    },
+    {
+      "name": "chris",
+      "phone": "8575961233",
+      "email": "chris85@gmail.com",
+      "address": "chris vadakevila",
+      "id": 9
+    },
+    {
+      "name": "aishwarya",
+      "phone": "9156782356",
+      "email": "aishwarya@gmail.com",
+      "address": "aishwarya villa",
+      "id": 10
+    },
+    {
+      "name": "Nowmiya",
+      "phone": "7896541236",
+      "email": "nowmiya@gmail.com",
+      "address": "nowmiya house kollam",
+      "id": 11
     }
   ],
-  "technicians": [],
-  "repairs": []
+  "technicians": [
+    {
+      "name": "suhail",
+      "phone": "9544001663",
+      "email": "suhail@gmail.com",
+      "specialization": "Hardware Repair",
+      "availability": "Unavailable",
+      "id": 1
+    },
+    {
+      "name": "manoj",
+      "phone": "7510856475",
+      "email": "manojpillai652@gmail.com",
+      "specialization": "Display / Screen Repair",
+      "availability": "Available",
+      "id": 2
+    }
+  ],
+  "repairs": [
+    {
+      "technicianId": "1",
+      "customer": "11",
+      "brand": "Apple",
+      "model": "18 pro max",
+      "description": "display replacement",
+      "cost": "35000",
+      "status": "Repairing",
+      "id": 1
+    },
+    {
+      "customer": "7",
+      "brand": "Apple",
+      "model": "17 pro",
+      "description": "display damage",
+      "cost": "15000",
+      "status": "Completed",
+      "id": 3
+    }
+  ],
+  "payments": [
+    {
+      "repairId": "1",
+      "amount": 35000,
+      "paymentDate": "2026-12-07",
+      "paymentMethod": "Card",
+      "status": "Pending",
+      "id": 1
+    },
+    {
+      "repairId": "3",
+      "amount": 15000,
+      "paymentDate": "2026-12-07",
+      "paymentMethod": "Cash",
+      "status": "Paid",
+      "id": 2
+    }
+  ]
 }
